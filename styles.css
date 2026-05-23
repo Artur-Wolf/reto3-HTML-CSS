@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #cccccc;
+    color: #000000;
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 28px;
+    color:#000000;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#form {
+    background-color: rgb(177, 186, 194);
+    width: 500px;
+    margin:auto;
+    padding: 20px;
+    border: 2px solid #000000;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight:bold;
+    color: #000000;
+    margin: 12px 0px 3px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 4px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color:#f1f1f1;
+}
+
+textarea {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    width: 100%;
+    height: 80px;
+    padding: 4px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color:#f1f1f1;
+    resize: vertical;
+}
+
+#form input[type="text"]:focus,
+#form input[type="email"]:focus,
+#form input[type="password"]:focus,
+#form textarea:focus {
+    border-color: #000000 ;
+    outline: 1px solid #000000;
+    background-color:#ffffff;
+}
+
+.checkbox {
+    display: flex;
+}
+
+.checkbox label {
+    font-size: 13px;
+    font-weight: normal;
+    margin: 5px;
+}
+
+#boton {
+    display: block;
+    background-color: #adadad;
+    color: #000000;
+    border: 1px solid #000000;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#boton:hover {
+    background-color: #9e9e9e;
+}
+
+#interests {
+    font-size: 14px;
+    font-weight:bold;
+    margin-bottom: 5px;
+}

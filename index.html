@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de la persona usuaria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Registro de la persona usuaria</h1>
+
+    <form id="form">
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre" id="nombre" placeholder="Escribe tu nombre">
+
+        <label for="apellido">Apellido:</label>
+        <input type="text" name="apellido" id="apellido" placeholder="Escribe tu apellido">
+
+        <label for="correo">Correo electronico:</label>
+        <input type="email" name="correo" id="correo" placeholder="Escribe tu correo electronico">
+
+        <label for="contrasena">Contraseña:</label>
+        <input type="password" name="contrasena" id="contrasena" placeholder="Escribe tu contraseña">
+
+        <label for="descripcion">Descripcion personal:</label>
+        <textarea name="descripcion" id="descripcion" placeholder="Escribe una breve descripcion sobre ti"></textarea>
+
+        <p id="interests">Intereses:</p>
+        <div class="checkbox">
+            <input type="checkbox" name="intereses" id="tecnologia" value="tecnologia">
+            <label for="tecnologia">Tecnologia</label>
+        </div>
+        <div class="checkbox">
+            <input type="checkbox" name="intereses" id="arte" value="arte">
+            <label for="arte">Arte</label>
+        </div>
+        <div class="checkbox">
+            <input type="checkbox" name="intereses" id="deportes" value="deportes">
+            <label for="deportes">Deportes</label>
+        </div>
+        <div class="checkbox">
+            <input type="checkbox" name="intereses" id="videojuegos" value="videojuegos">
+            <label for="videojuegos">Videojuegos</label>
+        </div>
+        
+        <button type="submit" id="boton">Registrarse</button>
+    </form>
+    
+</body>
+</html>
